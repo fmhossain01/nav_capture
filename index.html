@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nav</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NavBar Star Here ====================== -->
+    <header id="navbar">
+      <nav class="navbar fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="./images/nav_logo.png" alt="" />
+          </a>
+          <i class="fa-solid fa-bars nav_icon"></i>
+
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <a href="#" class="offcanvas-title" id="offcanvasNavbarLabel">
+                <img src="./images/nav_logo.png" alt="" />
+              </a>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Link</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Dropdown
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Another action</a>
+                    </li>
+                    <li>
+                      <hr class="dropdown-divider" />
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">Something else here</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+              <form class="d-flex mt-3" role="search">
+                <input
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Search"
+                  aria-label="Search"
+                />
+                <button class="btn btn-outline-success" type="submit">
+                  Search
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- ================= NavBar End Here ====================== -->
+    <!-- ================= Hero Section Start Here ====================== -->
+    <section id="hero">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-9 mx-auto">
+            <div class="hero_content">
+              <div class="hero_text">
+                <h1>
+                  See your <span>desired future</span> with our cinematic
+                  software
+                </h1>
+                <p>
+                  New dawn for indie filmmakers: an AI-powered video suite that
+                  boosts image quality and offers seamless, automated editing.
+                </p>
+              </div>
+              <div class="hero_icons d-flex gap-5">
+                <p><i class="fa-solid fa-check"></i> Use 300+ tools</p>
+                <p><i class="fa-solid fa-check"></i> Free Forever</p>
+                <p><i class="fa-solid fa-check"></i> 1.2% accuracy</p>
+                <p><i class="fa-solid fa-check"></i> Set up in just 1 day</p>
+              </div>
+              <button class="btn btn-custom">Start Free Trial Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= Hero Section End Here ====================== -->
+
+    <!-- ================= JS Script Connection ================== -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
